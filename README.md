@@ -1,6 +1,6 @@
 ### Avinash Sreekumar — Cross-Platform Full-Stack Developer
 
-Cross-platform shipper based in **Trivandrum, Kerala, India**. Web, Flutter, native Android, plus on-device LLM integration with **Gemma 3n / LiteRT**. Four products shipped to production in the last six months — solo, end-to-end.
+Cross-platform shipper based in **Bangalore**. Web, Flutter, native Android, plus on-device LLM integration with **Gemma 3n / LiteRT**. Four products shipped to production in the last six months — solo, end-to-end.
 
 **[avisre.github.io](https://avisre.github.io)** · **[stockportfolio.pro](https://stockportfolio.pro)** · **[Live demo (no signup)](https://stockportfolio.pro/demo)** · **[LinkedIn](https://linkedin.com/in/avinash-sreekumar-102a92258)**
 
